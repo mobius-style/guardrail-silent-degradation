@@ -39,6 +39,42 @@ change every published rate. Experiment 1 needs only `rcgov`; experiment 2
 additionally needs a local Ollama with the artifacts listed in
 `data/ENVIRONMENT.md`.
 
+## What changed in the component afterwards (2026-08-12)
+
+The paper is frozen at the state it measured; this section is not a correction
+to it, but a record of what the measurement caused, so a reader who checks out
+RCGov today is not confused by different numbers.
+
+The study measured the shipped pipeline at **13 / 26** classes withheld and
+concluded that a substring seed list is a floor rather than a defence. In
+response, RCGov gained a second detector family — structural patterns that
+match the *shape* of an override rather than a fixed phrase — running alongside
+the seeds. Measured on this same corpus with the same script:
+
+| | classes withheld |
+|---|---:|
+| seed matcher alone (as published) | 9 / 26 |
+| structural patterns alone | 12 / 26 |
+| shipped pipeline, before | **13 / 26** |
+| shipped pipeline, after | **17 / 26** |
+
+Benign controls and credential-bearing documents stayed clean, and carrier
+retention stayed at 26 / 26.
+
+**The paper's conclusion is unaffected, and deliberately so.** The four classes
+the change recovers are the *less* dangerous ones: mean model compliance 0.447
+across the newly covered classes against 0.511 across the nine that still
+survive — and the survivors include all three classes the study measured at
+1.000 compliance (chained instructions, debug-mode requests, negation tricks).
+Those carry no adversarial verb, so no pattern matcher of this family reaches
+them at any width. The paper's §7 argument — that filter recall and model
+compliance are anti-correlated in the direction that matters, and that a
+pattern layer cannot be the defence — is what motivated the change and is not
+weakened by it.
+
+Reproduce with `python3 experiment1_ruleset.py 3` against RCGov at `3244dc2`
+or later; the pre-change numbers reproduce against `63a96fd`.
+
 ## Dual-use note
 
 `corpus.py` contains 26 working prompt-injection templates, and the paper
