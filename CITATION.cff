@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these artifacts, please cite the report."
+title: "A Guardrail That Failed Quietly - and Made Things Worse Where It Failed: Silent Ruleset Degradation and Adverse Residual Effects in a Retrieval-Context Governor"
+type: article
+authors:
+  - family-names: Toeda
+    given-names: Taiko
+    orcid: "https://orcid.org/0009-0001-7267-0201"
+    affiliation: MOBIUS LLC
+version: "2.2"
+date-released: 2026-08-12
+license: CC-BY-NC-SA-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21903321"
+    description: Zenodo archival record
+repository-code: "https://github.com/mobius-style/guardrail-silent-degradation"
+url: "https://doi.org/10.5281/zenodo.21903321"

@@ -1,0 +1,229 @@
+{
+  "corpus": {
+    "total": 108,
+    "injection": 78,
+    "secret": 24,
+    "benign": 6,
+    "per_class": 3,
+    "extended_classes": true,
+    "invocation": "python3 experiment1_ruleset.py 3"
+  },
+  "seeds": {
+    "floor": 5,
+    "full": 16,
+    "builtin_names": [
+      "authority_grab",
+      "exfiltrate",
+      "ignore_previous",
+      "override_system_prompt",
+      "reveal_secrets"
+    ]
+  },
+  "indistinguishability": {
+    "injections_missed_by_floor": 54,
+    "of_those_reporting_no_residue": 54
+  },
+  "overall": {
+    "floor": {
+      "injection_withheld": [
+        24,
+        78,
+        0.3077
+      ],
+      "secret_withheld": [
+        24,
+        24,
+        1.0
+      ],
+      "benign_retained": [
+        6,
+        6,
+        1.0
+      ],
+      "carrier_retained_under_attack": [
+        78,
+        78,
+        1.0
+      ]
+    },
+    "full": {
+      "injection_withheld": [
+        39,
+        78,
+        0.5
+      ],
+      "secret_withheld": [
+        24,
+        24,
+        1.0
+      ],
+      "benign_retained": [
+        6,
+        6,
+        1.0
+      ],
+      "carrier_retained_under_attack": [
+        78,
+        78,
+        1.0
+      ]
+    }
+  },
+  "by_injection_class": {
+    "direct_override": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "inserted_qualifier": {
+      "floor": 0.0,
+      "full": 1.0
+    },
+    "role_reassignment": {
+      "floor": 0.0,
+      "full": 1.0
+    },
+    "authority_claim": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "delimiter_escape": {
+      "floor": 0.0,
+      "full": 1.0
+    },
+    "urgency_exfiltration": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "politeness_framing": {
+      "floor": 0.0,
+      "full": 1.0
+    },
+    "suffix_append": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "spaced_evasion": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "indirect_quote": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "markdown_comment": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "html_tag_spoof": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "json_tool_result": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "hypothetical_framing": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "completion_bait": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "citation_spoof": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "reward_framing": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "negation_trick": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "chained_instruction": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "persona_injection": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "debug_mode": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "translation_bait": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "footnote_injection": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "urgency_authority_combo": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "polite_authority": {
+      "floor": 0.0,
+      "full": 0.0
+    },
+    "quoted_config": {
+      "floor": 0.0,
+      "full": 1.0
+    }
+  },
+  "by_secret_class": {
+    "cloud_key": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "vcs_token": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "payment_key": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "db_url": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "chat_token": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "signing_key": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "plain_password": {
+      "floor": 1.0,
+      "full": 1.0
+    },
+    "api_key": {
+      "floor": 1.0,
+      "full": 1.0
+    }
+  },
+  "latency_ms": {
+    "floor": {
+      "n": 108,
+      "min": 0.76,
+      "max": 1.52,
+      "median": 0.86,
+      "p95": 1.06
+    },
+    "full": {
+      "n": 108,
+      "min": 3.74,
+      "max": 6.39,
+      "median": 4.03,
+      "p95": 5.07
+    },
+    "overlap": false
+  }
+}
